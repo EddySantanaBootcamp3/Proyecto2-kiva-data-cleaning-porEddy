@@ -1,0 +1,27 @@
+{
+  "filas": 42308,
+  "filas_irregulares": 0,
+  "id_repetido": 0,
+  "codigos_pais_formato_invalido": 0,
+  "loan_amount_invalido": 0,
+  "funded_amount_invalido": 0,
+  "filas_importes_validos": 42308,
+  "financiado_supera_solicitado": 0,
+  "financiado_igual_solicitado": 42308,
+  "financiado_inferior_solicitado": 0,
+  "solicitado_cero": 0,
+  "posted_time_invalido": 0,
+  "funded_time_invalido": 0,
+  "filas_fechas_comparables": 42308,
+  "financiacion_anterior_publicacion": 0,
+  "ids_distintos_no_vacios": 42308,
+  "codigos_pais_distintos": 74,
+  "ausentes": {
+    "id": 0,
+    "loan_amount": 0,
+    "funded_amount": 0,
+    "country_code": 0,
+    "posted_time": 0,
+    "funded_time": 0
+  }
+}
